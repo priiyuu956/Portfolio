@@ -2,6 +2,7 @@ import React from "react";
 import hackfest from "../assets/hackfest.png"
 import Gsoc from "../assets/Gsoc.png"
 import { motion } from "framer-motion";
+import Trithon from "../assets/Trithon.png"
 
 // Creating shorter variables for motion components to make code cleaner
 const MH2 = motion.h2; // Animated <h2> tag
@@ -12,8 +13,13 @@ const achieve = [
     {
     title: "HackFest – GDG Bhubaneswar",
     description:
-      "Participated in HackFest organized by GDG Bhubaneswar. Collaborated in a team to build and present a working prototype under strict time constraints, strengthening rapid development and problem-solving skills.",
+      "Participated in HackFest organized by GDG Bhubaneswar in January 2026. Collaborated in a team to build and present a working prototype under strict time constraints, strengthening rapid development and problem-solving skills.",
     image: hackfest,
+  },
+  {
+  "title": "Trithon  – Trident Hackathon",
+  "description": "Participated in Trithon March 2026, the flagship hackathon organized by Trident Hackathon Club. Collaborated in a team to design and develop an innovative solution under strict time constraints, securing a position among the Top 50 teams and enhancing problem-solving, teamwork, and rapid development skills.",
+  "image": Trithon,
   },
   {
     title: "Google Summer of Code",
