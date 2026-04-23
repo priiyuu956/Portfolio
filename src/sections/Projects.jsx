@@ -8,9 +8,7 @@ import { motion, useScroll, AnimatePresence } from "framer-motion";
 
 // Importing project images (desktop & mobile versions)
 import Homigomob from "../assets/Homigomob.png";
-import Zestromob from "../assets/Zestromob.png";
 import Homigo from "../assets/Homigo.png"
-import Zestro from "../assets/Zestro.png";
 
 const MH3 = motion.h3; 
 // Shortcut for <motion.h3> for easier typing
@@ -46,16 +44,10 @@ export default function Projects() {
   const projects = React.useMemo(
     () => [
       {
-        title: "HomigoStay - A Luxury Platform",
+        title: "Wonderlust - A Luxury Platform",
         link: "#",
         bgColor: "#0d4d3d",
         image: isMobile ? Homigomob : Homigo, // Mobile vs desktop image
-      },
-      {
-        title: "Zestro- Smart Recepie Generator",
-        link: "#",
-        bgColor: "#3884d3",
-        image: isMobile ? Zestromob : Zestro,
       },
     ],
     [isMobile] 

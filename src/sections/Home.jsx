@@ -1,15 +1,12 @@
 import React, { useState, useEffect, useMemo } from "react";
 import { motion } from "framer-motion";
 import avatar from "../assets/avator.png";
-import { FaXTwitter, FaLinkedinIn, FaGithub } from "react-icons/fa6";
-import { FaInstagram } from "react-icons/fa6";
+import { FaLinkedinIn, FaGithub } from "react-icons/fa6";
 import ParticleBackground from "../components/ParticlesBackground";
 
 const socials = [
-  { Icon: FaXTwitter, label: "X", href: "https://x.com/krishjaiswalx" },
-  { Icon: FaLinkedinIn, label: "LinkedIn", href: "https://www.linkedin.com/in/krishjaiswalx/" },
-  { Icon: FaInstagram, label: "Instagram", href: "https://www.instagram.com/krishjaiswalx/" },
-  { Icon: FaGithub, label: "GitHub", href: "https://github.com/krishjaiswalx" },
+  { Icon: FaLinkedinIn, label: "LinkedIn", href: "https://www.linkedin.com/in/priyankakumari956/" },
+  { Icon: FaGithub, label: "GitHub", href: "https://github.com/priiyuu956" },
 ];
 
 
@@ -122,7 +119,7 @@ const Home = React.forwardRef((props, ref) => {
               Hello, I&apos;m
               <br />
               <span className="text-white font-bold text-5xl sm:text-6xl md:text-7xl lg:text-8xl lg:whitespace-nowrap">
-                Krish Jaiswal
+                Priyanka Kumari
               </span>
             </motion.h1>
 

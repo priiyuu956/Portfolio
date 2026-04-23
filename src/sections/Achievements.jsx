@@ -10,17 +10,6 @@ const MDiv = motion.div; // Animated <div> tag
 
 // Array containing all testimonial data (name, role, review, image)
 const achieve = [
-    {
-    title: "HackFest – GDG Bhubaneswar",
-    description:
-      "Participated in HackFest organized by GDG Bhubaneswar in January 2026. Collaborated in a team to build and present a working prototype under strict time constraints, strengthening rapid development and problem-solving skills.",
-    image: hackfest,
-  },
-  {
-  "title": "Trithon  – Trident Hackathon",
-  "description": "Participated in Trithon March 2026, the flagship hackathon organized by Trident Hackathon Club. Collaborated in a team to design and develop an innovative solution under strict time constraints, securing a position among the Top 50 teams and enhancing problem-solving, teamwork, and rapid development skills.",
-  "image": Trithon,
-  },
   {
     title: "Google Summer of Code",
     description:

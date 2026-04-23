@@ -2,9 +2,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import {
-  FaXTwitter,
   FaLinkedinIn,
-  FaInstagram,
   FaGithub,
 } from "react-icons/fa6";
 
@@ -15,10 +13,8 @@ import {
  * - Add/remove items if you want more or fewer social platforms
  */
 const socials = [
-  { Icon: FaXTwitter, label: "X", href: "https://x.com/krishjaiswalx" },
-  { Icon: FaLinkedinIn, label: "LinkedIn", href: "https://www.linkedin.com/in/krishjaiswalx/" },
-  { Icon: FaInstagram, label: "Instagram", href: "https://www.instagram.com/krishjaiswalx/" },
-  { Icon: FaGithub, label: "GitHub", href: "https://github.com/krishjaiswalx" },
+  { Icon: FaLinkedinIn, label: "LinkedIn", href: "https://www.linkedin.com/in/priyankakumari956/" },
+  { Icon: FaGithub, label: "GitHub", href: "https://github.com/priiyuu956" },
 ];
 
 /**
@@ -70,7 +66,7 @@ const Footer = () => {
               textShadow: "0 2px 18px rgba(0,0,0,0.45)",
             }}
           >
-            Krish Jaiswal
+            Priyanka Kumari
           </h1>
         </div>
 
@@ -113,7 +109,7 @@ const Footer = () => {
         {/* --- Copyright / Trademark --- */}
         {/* Auto-updates year dynamically */}
         <p className="text-xs text-gray-400">
-          © {new Date().getFullYear()} Krish jaiswal. All rights reserved.
+          © {new Date().getFullYear()} Priyanka Kumari. All rights reserved.
         </p>
       </motion.div>
     </footer>
