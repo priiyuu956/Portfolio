@@ -1,8 +1,6 @@
 import React from "react";
-import hackfest from "../assets/hackfest.png"
 import Gsoc from "../assets/Gsoc.png"
 import { motion } from "framer-motion";
-import Trithon from "../assets/Trithon.png"
 
 // Creating shorter variables for motion components to make code cleaner
 const MH2 = motion.h2; // Animated <h2> tag
